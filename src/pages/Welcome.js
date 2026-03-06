@@ -6,20 +6,24 @@ function Welcome() {
   const navigate = useNavigate();
 
   return (
-    <MobileContainer>
+    <MobileContainer bottom>
 
-      <h2>Welcome to PopX</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <h2 className="title">Welcome to PopX</h2>
+
+      <p className="subtitle">
+        Lorem ipsum dolor sit amet,
+        consectetur adipiscing elit,
+      </p>
 
       <button
-        className="primary"
+        className="btn primary"
         onClick={() => navigate("/signup")}
       >
         Create Account
       </button>
 
       <button
-        className="secondary"
+        className="btn secondary"
         onClick={() => navigate("/login")}
       >
         Already Registered? Login
